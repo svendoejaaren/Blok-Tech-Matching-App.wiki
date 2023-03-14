@@ -3,7 +3,7 @@
 - [Ideas & Concept](https://github.com/svendoejaaren/Blok-Tech-Matching-App/wiki/concept)
 - [Target Audience](https://github.com/svendoejaaren/Blok-Tech-Matching-App/wiki/audience)
 - [Job Stories](https://github.com/svendoejaaren/Blok-Tech-Matching-App/wiki/story)
-- [Requirements]
+- [Requirements](https://github.com/svendoejaaren/Blok-Tech-Matching-App/wiki/requirements)
 - [Design & Styling]
 - [Interface]
 
