@@ -4,8 +4,7 @@
 - [Target Audience](https://github.com/svendoejaaren/Blok-Tech-Matching-App/wiki/audience)
 - [Job Stories](https://github.com/svendoejaaren/Blok-Tech-Matching-App/wiki/story)
 - [Requirements](https://github.com/svendoejaaren/Blok-Tech-Matching-App/wiki/requirements)
-- [Design & Styling]
-- [Interface]
+- [Interface](https://github.com/svendoejaaren/Blok-Tech-Matching-App/wiki/interface)
 
 ## Configuration
 
