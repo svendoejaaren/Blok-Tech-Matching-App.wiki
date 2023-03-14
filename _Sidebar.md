@@ -8,7 +8,7 @@
 
 ## Configuration
 
-- [Version Control]
+- [Version Control](https://github.com/svendoejaaren/Blok-Tech-Matching-App/wiki/git)
 - [Local Dev Environment]
 - [Linters and Standards]
 
