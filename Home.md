@@ -4,4 +4,4 @@ Blok Tech is een blok van ongeveer 10 weken waarin er geprogrameerd word. De vak
 
 Tijdens dit blok moeten we een thema verzinnen voor een matching applicatie en daar features voor programmeren. De eerste 5 weken van dit blok werk je individueel aan 1 of meer features en de 3 weken daarna werk je in een team samen om features te combineren in 1 gehele matching applicatie.
 
-Het process van in ieder geval mijn individuele features word in deze wiki verteld.
+Het process van mijn individuele features word in deze wiki verteld.
