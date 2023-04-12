@@ -14,7 +14,7 @@
 
 ## Server-side
 
-- [Templating engine]
+- [Templating engine](https://github.com/svendoejaaren/Blok-Tech-Matching-App/wiki/templating)
 - [Application structure]
 
 ## Client-side
