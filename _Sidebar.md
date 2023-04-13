@@ -1,28 +1,28 @@
 ## Concept
 
-- [Ideas & Concept](https://github.com/svendoejaaren/Blok-Tech-Matching-App/wiki/concept)
-- [Target Audience](https://github.com/svendoejaaren/Blok-Tech-Matching-App/wiki/audience)
-- [Job Stories](https://github.com/svendoejaaren/Blok-Tech-Matching-App/wiki/story)
-- [Requirements](https://github.com/svendoejaaren/Blok-Tech-Matching-App/wiki/requirements)
-- [Interface](https://github.com/svendoejaaren/Blok-Tech-Matching-App/wiki/interface)
+-   [Ideas & Concept](https://github.com/svendoejaaren/Blok-Tech-Matching-App/wiki/concept)
+-   [Target Audience](https://github.com/svendoejaaren/Blok-Tech-Matching-App/wiki/audience)
+-   [Job Stories](https://github.com/svendoejaaren/Blok-Tech-Matching-App/wiki/story)
+-   [Requirements](https://github.com/svendoejaaren/Blok-Tech-Matching-App/wiki/requirements)
+-   [Interface](https://github.com/svendoejaaren/Blok-Tech-Matching-App/wiki/interface)
 
 ## Configuration
 
-- [Version Control](https://github.com/svendoejaaren/Blok-Tech-Matching-App/wiki/git)
-- [Local Dev Environment]
-- [Linters and Standards]
+-   [Version Control](https://github.com/svendoejaaren/Blok-Tech-Matching-App/wiki/git)
+-   [Local Dev Environment](https://github.com/svendoejaaren/Blok-Tech-Matching-App/wiki/local)
+-   [Linters and Standards]
 
 ## Server-side
 
-- [Templating engine](https://github.com/svendoejaaren/Blok-Tech-Matching-App/wiki/templating)
-- [Application structure](https://github.com/svendoejaaren/Blok-Tech-Matching-App/wiki/structure)
+-   [Templating engine](https://github.com/svendoejaaren/Blok-Tech-Matching-App/wiki/templating)
+-   [Application structure](https://github.com/svendoejaaren/Blok-Tech-Matching-App/wiki/structure)
 
 ## Client-side
 
-- [Progressive Enhancement]
-- [API's research]
-- [Client-side Component]
+-   [Progressive Enhancement]
+-   [API's research]
+-   [Client-side Component]
 
 ## Meta
 
-- [Resources](https://github.com/svendoejaaren/Blok-Tech-Matching-App/wiki/resources)
+-   [Resources](https://github.com/svendoejaaren/Blok-Tech-Matching-App/wiki/resources)
