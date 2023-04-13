@@ -19,7 +19,7 @@
 
 ## Client-side
 
--   [Progressive Enhancement]
+-   [Progressive Enhancement](https://github.com/svendoejaaren/Blok-Tech-Matching-App/wiki/enhancement)
 -   [API's research]
 -   [Client-side Component]
 
