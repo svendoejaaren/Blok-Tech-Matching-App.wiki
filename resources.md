@@ -7,3 +7,4 @@
 -   https://eslint.org/docs/latest/use/configure/configuration-files#configuration-file-formats
 -   https://stylelint.io/user-guide/customize/
 -   https://github.com/DavidAnson/markdownlint
+-   https://prettier.io/
