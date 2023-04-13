@@ -27,4 +27,4 @@ Naast het uiterlijk zijn er voor het coderen zelf ook een aantal extensies die i
 
 Je kan een aantal dingen aanpassen in je VSCode omgeving om het coderen voor jezelf fijn en makkelijker te maken. Naast extensies kan je dit ook doen door waarden aan te passen of toe te voegen in een bestand wat "settings.json" heet. Deze instellingen gelden voor elk bestand waarmee je in VSCode werkt en dit kan je altijd aanpassen.
 
-Tot slot maak ik gebruik van eigen dot bestanden voor het vormgeven van de structuur van mijn code. Ik heb dit uitgeprobeerd met Eslint in .eslintrc.js en Prettier in .prettierrc. Meer hierover in het kopje [Linters and formatters]().
+Tot slot maak ik gebruik van eigen dot bestanden voor het vormgeven van de structuur van mijn code. Ik heb dit uitgeprobeerd met Eslint in .eslintrc.js en Prettier in .prettierrc. Meer hierover in het kopje [Linters and formatters](https://github.com/svendoejaaren/Blok-Tech-Matching-App/wiki/linters).

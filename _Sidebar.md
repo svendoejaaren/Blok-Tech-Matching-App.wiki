@@ -10,7 +10,7 @@
 
 -   [Version Control](https://github.com/svendoejaaren/Blok-Tech-Matching-App/wiki/git)
 -   [Local Dev Environment](https://github.com/svendoejaaren/Blok-Tech-Matching-App/wiki/local)
--   [Linters and Standards]
+-   [Linters and Standards](https://github.com/svendoejaaren/Blok-Tech-Matching-App/wiki/linters)
 
 ## Server-side
 
