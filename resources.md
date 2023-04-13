@@ -8,3 +8,6 @@
 -   https://stylelint.io/user-guide/customize/
 -   https://github.com/DavidAnson/markdownlint
 -   https://prettier.io/
+-   https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/#a-practical-example
+-   https://www.quirksmode.org/blog/archives/2021/02/progressive_enh_1.html
+-   https://archive.hankchizljaw.com/wrote/the-power-of-progressive-enhancement/
