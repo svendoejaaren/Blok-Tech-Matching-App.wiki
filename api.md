@@ -21,6 +21,6 @@ Ik wist niet zo goed wat ik moest doen totdat ik een docent de PokeAPI zag gebru
 
 ![PokeAPI](./images/pokeapi.png 'PokeAPI')
 
-De pokeAPI werkt door een een bepaalde request te 'fetchen' (een url op halen, wat een browser API is). Vervolgens krijg je dit terug als JSON bestand en met deze data kan je werken. Ik heb dit gedaan met een lijst van alle Pokemon die het 'vecht' type hebben. Alleen kreeg ik een lijst terug van alle namen van deze Pokemon en de url van deze pokemon waar individueel meer informatie over hun in staat. Hierdoor moest ik ook deze url fetchen. Toen kreeg ik informatie over een individuele vecht type Pokemon, waaronder het plaatje. Dit plaatje zet ik vervolgens op het formulier.
+De pokeAPI werkt door een een bepaalde request te 'fetchen' (een url op halen, wat een browser API is). Vervolgens krijg je dit terug als JSON bestand en met deze data kan je werken. Ik heb dit gedaan met een lijst van alle Pokemon die het 'vecht' type hebben. Alleen kreeg ik een lijst terug van alle namen van deze Pokemon en de url van deze pokemon waar individueel meer informatie over hun in staat. Hierdoor moest ik ook deze url fetchen. Toen kreeg ik informatie over een individuele vecht type Pokemon, waaronder het plaatje. Dit plaatje zet ik vervolgens op het formulier. Dit heb ik 2 keer gedaan voor de 2 verschillende niveau's waar je uit kan kiezen.
 
 ![PokeAPI in mijn component](./images/api-in-component.png 'PokeAPI in mijn component')

@@ -1,6 +1,6 @@
 # Progressive Enhancement
 
-Voor het vak Front-end development 2 moeten we gebruik maken progressive enhancement in onze component. Progressive enhancement is het maken van een website die bruikbaar is voor verschillende mensen in verschillende browsers. Je maakt iets simpels en voegt daar iets aan toe (enhance).
+Voor het vak Front-end development 2 moeten we gebruik maken progressive enhancement in onze component. Progressive enhancement is het maken van een website die bruikbaar is voor verschillende mensen in verschillende browsers. Je maakt iets simpels en voegt daar iets aan toe (enhance) door middel van CSS en JavaScript.
 
 Hoewel we steeds met nieuwe dingen bezig zijn, is het niet de bedoeling dat we mensen die verouderde browsers gebruiken negeren. Dit geldt ook voor mensen die voor hun werk Javascript uit hebben staan. De website of app hoort niet kapot te gaan als dat het geval is. De hoofdfunctionaliteit hoort nog steeds te werken, al ziet het er wellicht minder goed uit.
 
