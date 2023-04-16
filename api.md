@@ -2,6 +2,8 @@
 
 Een tweede onderdeel die ik moet gebruiken in mijn component is een API. Dit kan een browser API zijn of een API van een bedrijf of website (third party).
 
+## Onderzoek
+
 Voor mijn component wil ik mijn eerste idee van een registratie formulier uitwerken (zie ontwerp). Eerst wilde ik dit ook integreren in mijn matching applicatie en ging dus op zoek naar fitness API's. Ik heb 2 opties gevonden:
 
 -   [Exercises API](https://api-ninjas.com/api/exercises)
@@ -16,6 +18,8 @@ Alle 2 de opties zijn websites die een overzicht hebben van allerlei API's voor 
 En als ik op Rapid API zoek naar gratis fitness API's krijg ik alleen een aantal COVID-19 API's te zien, die ik niet nodig heb voor mijn component
 
 ![COVID 19 API's die ik niet nodig heb](./images/niet-nodig-api.png "COVID 19 API's die ik niet nodig heb")
+
+## Resultaat
 
 Ik wist niet zo goed wat ik moest doen totdat ik een docent de PokeAPI zag gebruiken: Een API die allerlei gegevens van Pokemons heeft. Toen bedacht ik me dat ik via deze API een aantal plaatjes van Pokemon kan gebruiken voor het aangeven van het niveau. Rond deze tijd had ik ook besloten om deze component apart te maken en niet te integreren in de matching applicatie, vandaar dat die daar niet in te zien is.
 
