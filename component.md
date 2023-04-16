@@ -6,7 +6,7 @@ Als eerst ben ik begonnen met uitzoeken hoe ik de plaatjes van vecht type pokemo
 
 Vervolgens ben ik het formulier wat meer gaan stijlen. Na wat onderzoek te hebben gedaan kwam ik dit plaatje tegen van [londonimageinstitute](https://londonimageinstitute.com/how-to-empower-yourself-with-color-psychology/):
 
-![Color explanation](./images/colors.jpg 'Color explanation')
+![Kleuren uitleg](./images/colors.jpg 'Kleuren uitleg')
 
 Hierop staat dat de kleur rood voor kracht staat. Aangezien deze component inspiratie haalt uit mijn matching feature over fitness, heb ik die kleur gekozen als primaire kleur. Vervolgens heb ik op [mycolor.space](https://mycolor.space/) gezocht naar een leuk kleurenpalette en heb ik voor deze gekozen:
 
