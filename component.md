@@ -2,6 +2,8 @@
 
 Zoals eerder besproken ben ik bezig geweest met een component maken waarbij je in een aantal stappen door een registratieformulier heen kan gaan. Hoewel deze component niet direct bij mijn individuele feature hoort, heb ik dat wel als inspiratie behouden bij sommige onderdelen.
 
+## Onderzoek
+
 Als eerst ben ik begonnen met uitzoeken hoe ik de plaatjes van vecht type pokemon van de PokeAPI in mijn browser kon laten zien. Ik heb dat voor elkaar gekregen dankzij [deze tutorial](https://www.youtube.com/watch?v=T-VQUKeSU1w). Vervolgens ben ik gaan kijken hoe ik een multi-step registratieformulier kan maken met HTML, CSS en Javascript. Na wat zoeken kwam ik [deze tutorial](https://www.youtube.com/watch?v=fitzRoZjK24) tegen die een simpel uitziend formulier had dus die ben ik gaan volgen. Het is gelukt om een multi-step formulier te maken (wat ik later zal laten zien) maar de code die in deze tutorial werd gebruikt was grotendeels in ES5 Javascript (met 'var' en '.onclick()') dus moest ik dit omzetten naar ES6 Javascript (door gebruik van 'const' en 'let' in plaats van 'var' en '.addEventListener('click', ...)' in plaats van .onclick()).
 
 Vervolgens ben ik het formulier wat meer gaan stijlen. Na wat onderzoek te hebben gedaan kwam ik dit plaatje tegen van [londonimageinstitute](https://londonimageinstitute.com/how-to-empower-yourself-with-color-psychology/):
@@ -11,6 +13,8 @@ Vervolgens ben ik het formulier wat meer gaan stijlen. Na wat onderzoek te hebbe
 Hierop staat dat de kleur rood voor kracht staat. Aangezien deze component inspiratie haalt uit mijn matching feature over fitness, heb ik die kleur gekozen als primaire kleur. Vervolgens heb ik op [mycolor.space](https://mycolor.space/) gezocht naar een leuk kleurenpalette en heb ik voor deze gekozen:
 
 ![Kleurenpalette](./images/palette.png 'Kleurenpalette')
+
+## Resultaat
 
 Door dit te combineren met wat ik heb gemaakt met behulp van de tutorials, heb ik dit gemaakt:
 
@@ -29,6 +33,8 @@ Dit wordt in CSS gedaan. Ik wilde dit eerst doen met radiobuttons aangezien je d
 Tot slot is de 'Volgende' knop van tekst veranderd bij de laatste stap naar 'Registreer' (door middel van Javascript). Als je op deze knop klikt ben je "geregistreerd" en krijg je deze pagina te zien:
 
 ![Welkompagina](./images/welkom.png 'Welkompagina')
+
+## Progressive enhancement/Graceful degradation
 
 Daarna ben ik gaan kijken hoe ik progressive enhancement hierin kon integreren, of in dit geval graceful degradation. Dit heb ik gedaan door Javascript uit te schakelen en te kijken hoe mijn formulier er dan uitzag en of het nog werkt. Het werkt hetzelfde als zonder Javascript alleen staat alles nu onder elkaar. Ik heb toen, met behulp van CSS, ruimte gecreëerd tussen de verschillende secties (stappen). Ook heb ik de tekst van de 'Volgende' knop veranderd naar 'Registreren', aangezien je niet meer naar een volgende scherm gaat voor de volgende stap. Tot slot heb ik de plaatjes van de pokemon gedownload en deze in image tags in de HTML gezet, zodat ze nog steeds zichtbaar zijn als Javascript is uitgeschakeld. Dit en de tekst op de knop wordt in Javascript zo bewerkt zodat deze er niet dubbel op staan wanneer Javascript aanstaat. Het resultaat hiervan ziet er zo uit:
 
